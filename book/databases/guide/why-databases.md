@@ -59,4 +59,4 @@ A few points to remember:
 - A few genes have a second MANE transcript, labelled **MANE Plus Clinical**, where one transcript is not enough to report all clinically relevant variants. LMNA is an example: lamin A (NM_170707.4) is MANE Select, lamin C (NM_005572.4) is MANE Plus Clinical.
 - UniProt's *canonical* protein sequence is chosen by UniProt's own rules and need not be the MANE protein. For IGF1, UniProt's canonical sequence is the 195-residue form. Expect different databases to report different "lengths" for the same protein.
 
-More information: <https://www.ncbi.nlm.nih.gov/refseq/MANE/> and <https://www.ensembl.org/info/genome/genebuild/mane.html>.
+More information: <https://www.ncbi.nlm.nih.gov/refseq/MANE/> and <https://tark.ensembl.org/web/mane_project/>.

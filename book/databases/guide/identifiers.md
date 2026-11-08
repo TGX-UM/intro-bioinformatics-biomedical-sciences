@@ -7,7 +7,7 @@
 The table lists the identifiers you meet in the practicals. Examples are for IGF1 unless stated otherwise.
 
 | Identifier | Database | Refers to | Example | What to know |
-|---|---|---|---|---|
+|-------|---------|----------|-------------|-----------|
 | Gene ID (a number) | NCBI Gene | gene | 3479 | Plain number, no prefix. Also called Entrez Gene ID |
 | ENSG… | Ensembl | gene | ENSG00000017427.19 | ENS + G for gene; the human prefix has no species letters. Version after the dot |
 | ENST… | Ensembl | transcript | ENST00000337514.11 | One gene has many ENSTs. Recently added models have high numbers, such as ENST00001004634 |

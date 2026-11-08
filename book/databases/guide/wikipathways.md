@@ -4,7 +4,7 @@
 ```{tags} WikiPathways, pathways
 ```
 
-**What it is.** WikiPathways, <https://www.wikipathways.org/>, is an open, community-curated database of biological pathway diagrams, maintained by teams at Maastricht University (Department of Translational Genomics) and the Gladstone Institutes in San Francisco. Anyone can contribute or correct a pathway; curators review the changes. All content is CC0, free for any reuse.
+**What it is.** WikiPathways, <https://www.wikipathways.org/>, is an open, community-curated database of biological pathway diagrams, maintained by teams at the Gladstone Institutes in San Francisco and Maastricht University. Anyone can contribute or correct a pathway; curators review the changes. All content is CC0, free for any reuse.
 
 **What question it answers.** In which processes does this gene or compound take part? What acts upstream and downstream of it? Is it stimulated or inhibited, and by what?
 
