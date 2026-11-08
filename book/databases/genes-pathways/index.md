@@ -1,7 +1,34 @@
+---
+bioschemas:
+  description: "Practical on genes, pathways and compounds: follow IGF-1 through OMIM, WikiPathways and Ensembl, place it in the PI3K-Akt-mTOR pathway, look up compounds in ChEBI and PubChem, and study a growth gene of your choice in NCBI Gene."
+  keywords: [IGF1, OMIM, WikiPathways, Ensembl, ChEBI, PubChem, NCBI Gene, pathways, compounds]
+  about: [topic_0602, topic_0622, topic_2258]
+  teaches:
+    - Find which diseases a gene is linked to, and which variants cause them, in OMIM
+    - Read a pathway diagram in WikiPathways and place a gene, protein or metabolite in its biological context
+    - Look up a small molecule and its biological roles in ChEBI and PubChem
+    - Describe a gene's location, transcripts, homologues and phenotypes in Ensembl and NCBI Gene
+  timeRequired: PT3H
+  learningResourceType: [exercise]
+  isPartOf: databases/index
+  hasPart: [databases/genes-pathways/a1-omim, databases/genes-pathways/a2-wikipathways, databases/genes-pathways/a3-ensembl, databases/genes-pathways/a4-pi3k-pathway, databases/genes-pathways/a5-compound, databases/genes-pathways/a6-ncbi-gene, databases/genes-pathways/extra-cert1]
+---
 (db-p1)=
 # Practical 1: Genes, pathways and compounds
 
 *Total time: about 3 hours.*
+
+:::{admonition} Materials
+:class: tip
+- **Introductory lecture:** below (recording to follow).
+- **Videos and readings:** three introductions, listed under *Before you start*.
+- **Reference guide:** [OMIM](../guide/omim.md), [WikiPathways](../guide/wikipathways.md),
+  [Ensembl](../guide/ensembl.md), [ChEBI](../guide/chebi.md), [PubChem](../guide/pubchem.md),
+  [NCBI Gene](../guide/ncbi-gene.md).
+
+```{tags} OMIM, WikiPathways, Ensembl, ChEBI, PubChem, NCBI Gene, genes, pathways, small molecules
+```
+:::
 
 Growth is regulated by many molecular interactions, and Insulin-like Growth Factor 1 (IGF-1)
 plays a central role in development, growth and muscle and bone biology. In this practical you

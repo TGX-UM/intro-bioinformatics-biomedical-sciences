@@ -1,6 +1,9 @@
 (db-guide-omim)=
 # OMIM
 
+```{tags} OMIM, genetic variants, human disease
+```
+
 **What it is.** OMIM, *Online Mendelian Inheritance in Man*, <https://omim.org/>, is a catalogue of human genes and genetic phenotypes, with a focus on Mendelian disorders. It is written and curated by experts at Johns Hopkins University, who summarise the published literature in readable text entries. It started as a printed book by Victor McKusick in the 1960s.
 
 **What question it answers.** Which diseases are linked to this gene, and with what inheritance pattern? What is known about this genetic disease, and which genes cause it? Which variants in this gene were described in the literature, and what did those papers find?

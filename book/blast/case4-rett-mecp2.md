@@ -1,5 +1,18 @@
+---
+bioschemas:
+  description: "BLASTn exercise: identify the gene in a patient sequence and locate the mutation behind Rett syndrome in MECP2."
+  keywords: [BLASTn, MECP2, Rett syndrome, mutation, NCBI Gene]
+  about: [topic_0080, topic_0199, topic_3325]
+  timeRequired: PT10M
+  learningResourceType: [exercise]
+  competencyRequired: ["Part 1 of the Sequence alignment and BLAST module"]
+  isPartOf: blast/index
+---
 (blast-case4)=
 # Case 4: A gene behind Rett syndrome (BLASTn)
+
+```{tags} BLAST, NCBI Gene, FASTA, sequence alignment, genetic variants, human disease
+```
 
 *Time: 10 min.*
 

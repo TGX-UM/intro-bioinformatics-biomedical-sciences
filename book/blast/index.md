@@ -1,7 +1,39 @@
+---
+bioschemas:
+  description: "Workshop on comparing DNA and protein sequences: pairwise alignment by hand, then NCBI BLAST (BLASTp, BLASTx, BLASTn) on four real cases: hemoglobin paralogues, an unknown chicken transcript, a food-borne pathogen identified from its 16S rRNA gene, and a gene behind Rett syndrome."
+  keywords: [BLAST, sequence alignment, BLASTp, BLASTx, BLASTn, substitution matrix, BLOSUM, PAM, E-value, NCBI]
+  about: [topic_0080, topic_0160, topic_0091]
+  teaches:
+    - Align two short DNA sequences by hand and describe their identity, mismatches and gaps
+    - Transcribe and translate a DNA sequence and explain how a mutation can change the protein
+    - Choose a suitable PAM or BLOSUM substitution matrix and score a protein alignment with gap penalties
+    - Choose the right BLAST program (BLASTp, BLASTx, BLASTn) and database for a question
+    - Read a BLAST result, including score, E-value, percentage identity, query coverage and the alignments
+    - Use BLAST to compare paralogous proteins, find a gene in a poorly annotated genome, identify a bacterium from its 16S rRNA gene, and locate a disease-causing mutation
+  timeRequired: PT2H
+  learningResourceType: [tutorial, exercise]
+  isPartOf: intro
+  hasPart: [blast/background/index, blast/part1-pairwise-alignment, blast/case1-hemoglobin, blast/case2-avian-lactase, blast/case3-16s-pathogen, blast/case4-rett-mecp2]
+---
 (blast)=
 # Sequence alignment and BLAST
 
 *Course: BBS1001, bachelor Biomedical Sciences, year 1. Total time: about 2 hours.*
+
+:::{admonition} Materials
+:class: tip
+- **Introductory lecture:** below (recording to follow).
+- **Background:** seven [background chapters](background/index.md), about 30 minutes of
+  reading.
+- **Video:** NCBI's [*A Practical Guide to NCBI BLAST*](https://www.youtube.com/watch?v=KLBE0AuH-Sk).
+- **Data:** the query sequences of [Case 2](case2-avian-lactase.md),
+  [Case 3](case3-16s-pathogen.md) and [Case 4](case4-rett-mecp2.md), as FASTA files to
+  download.
+- **Tool:** NCBI BLAST, <https://blast.ncbi.nlm.nih.gov>.
+
+```{tags} BLAST, sequence alignment, homology
+```
+:::
 
 Comparing sequences is one of the most common things a biomedical scientist does with a
 computer. Is this gene the same as that one? Which organism did this DNA come from? Where does a

@@ -1,8 +1,34 @@
+---
+bioschemas:
+  description: "Capstone practical: follow one gene (TP53, LMNA or APOE) through NCBI Gene, Ensembl, OMIM, UniProt, WikiPathways and dbSNP/ClinVar, from identifiers to phenotypes, and see where the databases agree and why they differ."
+  keywords: [TP53, LMNA, APOE, NCBI Gene, Ensembl, OMIM, UniProt, WikiPathways, dbSNP, ClinVar, identifiers]
+  about: [topic_0091, topic_0199, topic_0622]
+  teaches:
+    - Follow one gene through all these databases and explain why they do not always agree
+  timeRequired: PT1H20M
+  learningResourceType: [exercise]
+  competencyRequired: ["Practicals 1 and 2 of the Biological databases module"]
+  isPartOf: databases/index
+  hasPart: [databases/one-gene/assignment]
+---
 (db-p3)=
 # Practical 3: One gene through all six databases
 
 *Total time: about 80 minutes. Do [Practical 1](../genes-pathways/index.md) and
 [Practical 2](../variants-proteins/index.md) first.*
+
+:::{admonition} Materials
+:class: tip
+- **Introductory lecture:** below (recording to follow).
+- **Reference guide:** all of it, in particular
+  [Why use databases at all?](../guide/why-databases.md) and the
+  [Identifier cheat-sheet](../guide/identifiers.md).
+- **Before this practical:** [Practical 1](../genes-pathways/index.md) and
+  [Practical 2](../variants-proteins/index.md).
+
+```{tags} NCBI Gene, Ensembl, OMIM, UniProt, WikiPathways, dbSNP, ClinVar, genes, identifiers, human disease
+```
+:::
 
 This practical brings everything together. You choose one gene, TP53 (cancer), LMNA (ageing) or
 APOE (Alzheimer disease), and follow it through NCBI Gene, Ensembl, OMIM, UniProt, WikiPathways

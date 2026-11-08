@@ -1,55 +1,25 @@
+---
+bioschemas:
+  description: "An open curriculum of browser-based bioinformatics practicals for bachelor Biomedical Sciences students: sequence alignment and BLAST, biological databases, and pathways and cell signalling. No installation and no programming required."
+  keywords: [bioinformatics, BLAST, sequence alignment, biological databases, Ensembl, NCBI Gene, UniProt, dbSNP, ClinVar, OMIM, WikiPathways, ChEBI, PubChem, pathways, undergraduate teaching, open educational resource]
+  about: [topic_0091, topic_3344, topic_0080, topic_0199, topic_0078, topic_0602]
+  learningResourceType: [e-book]
+  hasPart: [blast/index, databases/index]
+  extra:
+    isBasedOn:
+      "@type": LearningResource
+      name: "Protein and DNA Sequence alignment: finding and comparing sequences"
+      url: "https://github.com/BiGCAT-UM/BLAST-OER"
+      license: "https://creativecommons.org/licenses/by/4.0/"
+    contributor:
+      - {"@type": Person, name: Chris Evelo, identifier: "https://orcid.org/0000-0002-5301-3142"}
+      - {"@type": Person, name: Friederike Ehrhart, identifier: "https://orcid.org/0000-0002-7770-620X"}
+    funder:
+      "@type": Organization
+      name: "Maastricht University Library, OpenUP programme"
+---
 (intro)=
 # Introduction to Bioinformatics for Biomedical Sciences
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LearningResource",
-  "dct:conformsTo": {
-    "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
-    "@type": "CreativeWork"
-  },
-  "@id": "https://tgx-um.github.io/intro-bioinformatics-biomedical-sciences/",
-  "url": "https://tgx-um.github.io/intro-bioinformatics-biomedical-sciences/",
-  "name": "Introduction to Bioinformatics for Biomedical Sciences",
-  "description": "An open curriculum of browser-based bioinformatics practicals for bachelor Biomedical Sciences students: sequence alignment and BLAST, biological databases, and pathways and cell signalling. No installation and no programming required.",
-  "keywords": "bioinformatics, BLAST, sequence alignment, biological databases, Ensembl, NCBI Gene, UniProt, dbSNP, ClinVar, OMIM, WikiPathways, pathways, undergraduate teaching, open educational resource",
-  "inLanguage": "en",
-  "learningResourceType": "e-book",
-  "educationalLevel": "Undergraduate, bachelor",
-  "isAccessibleForFree": true,
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "audience": {
-    "@type": "EducationalAudience",
-    "educationalRole": "student",
-    "name": "Bachelor students in Biomedical Sciences, and self-learners new to bioinformatics"
-  },
-  "author": [
-    { "@type": "Person", "name": "Marvin Martens", "identifier": "https://orcid.org/0000-0003-2230-0840" },
-    { "@type": "Person", "name": "Egon Willighagen", "identifier": "https://orcid.org/0000-0001-7542-0286" },
-    { "@type": "Person", "name": "Lars Eijssen", "identifier": "https://orcid.org/0000-0002-6473-2839" },
-    { "@type": "Person", "name": "Susan Coort", "identifier": "https://orcid.org/0000-0003-1224-9690" }
-  ],
-  "provider": {
-    "@type": "Organization",
-    "name": "Department of Translational Genomics, Maastricht University"
-  },
-  "isBasedOn": {
-    "@type": "LearningResource",
-    "name": "Protein and DNA Sequence alignment: finding and comparing sequences",
-    "url": "https://github.com/BiGCAT-UM/BLAST-OER",
-    "license": "https://creativecommons.org/licenses/by/4.0/"
-  },
-  "contributor": [
-    { "@type": "Person", "name": "Chris Evelo", "identifier": "https://orcid.org/0000-0002-5301-3142" },
-    { "@type": "Person", "name": "Friederike Ehrhart", "identifier": "https://orcid.org/0000-0002-7770-620X" }
-  ],
-  "funder": {
-    "@type": "Organization",
-    "name": "Maastricht University Library, OpenUP programme"
-  }
-}
-</script>
 
 Biomedical Sciences students at Maastricht University meet bioinformatics in a series of computer
 practicals spread across several courses: running sequence searches, querying biological

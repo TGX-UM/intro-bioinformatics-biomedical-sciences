@@ -1,6 +1,9 @@
 (db-p1-a5)=
 # Assignment 5: Your version's compound in ChEBI and PubChem
 
+```{tags} WikiPathways, ChEBI, PubChem, pathways, small molecules
+```
+
 *Time: 15 min.*
 
 :::{note}

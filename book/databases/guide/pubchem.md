@@ -1,6 +1,9 @@
 (db-guide-pubchem)=
 # PubChem
 
+```{tags} PubChem, small molecules
+```
+
 **What it is.** PubChem, <https://pubchem.ncbi.nlm.nih.gov/>, is NCBI's open chemistry database and one of the largest chemical collections in the world. It **aggregates** information from hundreds of depositors: chemical suppliers, other databases, journals, government agencies and screening centres.
 
 PubChem has three linked collections: **Substances** (SID; each record as deposited by a source), **Compounds** (CID; one per unique chemical structure, merging substances with the same structure) and **BioAssays** (AID; results of biological screening experiments). For most purposes you want the **compound**, identified by its **CID**.

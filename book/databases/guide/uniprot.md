@@ -1,6 +1,9 @@
 (db-guide-uniprot)=
 # UniProt
 
+```{tags} UniProt, proteins
+```
+
 **What it is.** UniProt, <https://www.uniprot.org/>, is the central database of protein sequences and their function, run by a consortium of EMBL-EBI, the SIB Swiss Institute of Bioinformatics and the Protein Information Resource (PIR) in the USA. Its main part, **UniProtKB**, has two sections:
 
 - **Reviewed (Swiss-Prot)**: entries curated by experts, who read the literature and summarise it with references and evidence. About 576,000 entries, about 20,400 of them human (release 2026_03).

@@ -1,3 +1,12 @@
+---
+bioschemas:
+  description: "Reference guide to the online biological databases used in the practicals: identifiers and reference transcripts, then one page each on OMIM, WikiPathways, Ensembl, NCBI Gene, dbSNP and ClinVar, UniProt, ChEBI and PubChem, with how to read their current websites and the most common mistakes."
+  keywords: [biological databases, identifiers, MANE, OMIM, WikiPathways, Ensembl, NCBI Gene, dbSNP, ClinVar, UniProt, ChEBI, PubChem]
+  about: [topic_0091, topic_0199, topic_0078, topic_0602, topic_2258]
+  learningResourceType: [reference, reading material]
+  isPartOf: databases/index
+  hasPart: [databases/guide/why-databases, databases/guide/identifiers, databases/guide/omim, databases/guide/wikipathways, databases/guide/ensembl, databases/guide/ncbi-gene, databases/guide/dbsnp-clinvar, databases/guide/uniprot, databases/guide/chebi, databases/guide/pubchem, databases/guide/where-to-look, databases/guide/not-covered]
+---
 (db-guide)=
 # Reference guide to online resources
 

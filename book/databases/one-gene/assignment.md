@@ -1,6 +1,9 @@
 (db-p3-a1)=
 # Assignment 1: One gene through all six databases
 
+```{tags} NCBI Gene, Ensembl, OMIM, UniProt, WikiPathways, dbSNP, ClinVar, genes, identifiers, human disease
+```
+
 *Time: 80 min.*
 
 :::{note}

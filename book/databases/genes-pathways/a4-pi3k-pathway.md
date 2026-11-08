@@ -1,6 +1,9 @@
 (db-p1-a4)=
 # Assignment 4: Another biological context of IGF-1 from WikiPathways
 
+```{tags} WikiPathways, ChEBI, PubChem, pathways, small molecules
+```
+
 *Time: 20 min.*
 
 :::{note}

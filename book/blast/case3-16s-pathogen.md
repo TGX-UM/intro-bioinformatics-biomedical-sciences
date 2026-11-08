@@ -1,5 +1,18 @@
+---
+bioschemas:
+  description: "BLASTn exercise: identify a food-borne bacterium from its 16S rRNA gene sequence."
+  keywords: [BLASTn, 16S rRNA, bacterial identification, food-borne pathogen, taxonomy]
+  about: [topic_0080]
+  timeRequired: PT20M
+  learningResourceType: [exercise]
+  competencyRequired: ["Part 1 of the Sequence alignment and BLAST module"]
+  isPartOf: blast/index
+---
 (blast-case3)=
 # Case 3: Identifying a food-borne pathogen (BLASTn)
+
+```{tags} BLAST, FASTA, sequence alignment
+```
 
 *Time: 20 min.*
 

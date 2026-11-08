@@ -1,6 +1,9 @@
 (db-p1-a1)=
 # Assignment 1: Genetic variants in the IGF1 gene in OMIM
 
+```{tags} OMIM, genetic variants, human disease
+```
+
 *Time: 30 min.*
 
 :::{note}

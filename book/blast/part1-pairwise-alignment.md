@@ -1,5 +1,21 @@
+---
+bioschemas:
+  description: "Exercises in pairwise sequence alignment by hand: compare two DNA sequences, translate DNA to protein, choose a scoring matrix, score a protein alignment with BLOSUM80, and apply gap penalties."
+  keywords: [pairwise alignment, sequence alignment, BLOSUM, PAM, gap penalty, translation]
+  about: [topic_0080]
+  teaches:
+    - Align two short DNA sequences by hand and describe their identity, mismatches and gaps
+    - Translate a DNA sequence and explain how a mutation can change the protein
+    - Score a protein alignment with a substitution matrix and gap penalties
+  timeRequired: PT30M
+  learningResourceType: [exercise]
+  isPartOf: blast/index
+---
 (blast-part1)=
 # Part 1: Pairwise sequence alignment
+
+```{tags} sequence alignment, proteins
+```
 
 *Time: 30 min. Pen and paper, no computer needed. This part recaps the lecture.*
 

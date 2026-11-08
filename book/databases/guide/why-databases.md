@@ -1,6 +1,9 @@
 (db-guide-why-databases)=
 # Why use databases at all?
 
+```{tags} identifiers, genes
+```
+
 A textbook gives you a well-organised overview of a process, and for learning the basics it is hard to beat. But a textbook is written once and revised every few years, while new findings on genes, proteins and diseases appear every day. Databases are where that knowledge is collected, structured and kept up to date. They are also where you find information that no textbook would print: every known variant in a gene, its frequency in different populations, every tissue in which it is expressed, every experiment that showed two proteins interact.
 
 ## Primary and aggregating resources

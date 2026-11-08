@@ -1,6 +1,9 @@
 (db-guide-ensembl)=
 # Ensembl
 
+```{tags} Ensembl, genes, genetic variants, homology
+```
+
 **What it is.** Ensembl, <https://www.ensembl.org/>, is a genome database run by the European Bioinformatics Institute (EMBL-EBI) near Cambridge, UK. It produces its own annotation of genes and transcripts on the genomes of humans and many other species, and integrates variants, comparative genomics (homologues) and regulatory data on top of it.
 
 **What question it answers.** Where in the genome is this gene, on which strand, and what does its structure look like? Which transcripts does it have, and which of them code for protein? Which genes in other species are its orthologues? What does a given variant do to each transcript, and how common is it?

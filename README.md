@@ -35,6 +35,51 @@ teachbooks build book          # output in book/_build/html/index.html
    answers were checked against the live resources.
 3. Add the module as a new part in `book/_toc.yml` and to the module table in `book/intro.md`.
 4. List every third-party figure or screenshot, with its licence, in `THIRD-PARTY.md`.
+5. Tag and annotate the pages (next section).
+
+## Annotating a page
+
+**Tags** help readers move between pages that use the same database, tool or topic. Put them
+right under the page title (on a practical page, inside its Materials box):
+
+````markdown
+```{tags} UniProt, dbSNP, genetic variants
+```
+````
+
+Each tag gets its own page under "All tags". Use the names of databases and tools as the
+databases spell them (`NCBI Gene`, `dbSNP`, `WikiPathways`), and reuse the existing topics
+(`sequence alignment`, `homology`, `genes`, `genetic variants`, `human disease`, `proteins`,
+`pathways`, `small molecules`, `identifiers`). A new topic also goes in `tags_badge_colors` in
+`book/_config.yml`, so that it shows grey like the others.
+
+**Materials box.** Each practical page opens with a `Materials` tip listing what goes with it:
+lecture recording, background reading, reference-guide pages, data files, tools.
+
+**Bioschemas metadata** makes the book findable in [TeSS](https://tess.elixir-europe.org),
+[Taxila.nl](https://taxila.nl) and search engines. Give module pages, practicals, BLAST cases
+and the two reference sections a `bioschemas:` block in their front matter; single assignment
+pages do not need one. `book/_ext/bioschemas_jsonld.py` turns the block into JSON-LD
+(Bioschemas TrainingMaterial 1.0) and lists the keys it understands. Example:
+
+```yaml
+---
+bioschemas:
+  description: "One or two sentences on what the page teaches and how."
+  keywords: [UniProt, proteins]
+  about: [topic_0078]            # EDAM topics: https://edamontology.github.io/edam-browser/
+  teaches:
+    - Describe a protein's function, location and structure in UniProt
+  timeRequired: PT30M            # ISO 8601 duration
+  learningResourceType: [exercise]
+  isPartOf: databases/index      # page names, without .md
+---
+```
+
+Authors default to the four editors; set `authors:` (keys of `bioschemas_people` in
+`book/_config.yml`) for chapters written by others. Check a deployed page with the Bioschemas testing tool linked in the footer of
+[TeSS](https://tess.elixir-europe.org). The build
+also writes `sitemap.xml`, which TeSS uses to find the pages.
 
 ## Licence
 

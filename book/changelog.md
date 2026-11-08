@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 (November 2026)
+
+- Tags: every page carries the databases, tools and topics it uses, and each tag has a page
+  listing all pages with it (see *All tags* under *About this book*).
+- Each practical page opens with a Materials box: lecture, background reading, reference-guide
+  pages, data files and tools.
+- Bioschemas metadata on the book, module, practical and reference pages, and a sitemap, so the
+  book can be registered in TeSS and Taxila.nl.
+
 ## 0.3.1 (October 2026)
 
 - Module 2 restructured for the book rather than for one course: three practicals by topic

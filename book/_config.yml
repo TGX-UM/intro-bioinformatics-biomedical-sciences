@@ -14,10 +14,14 @@ html:
 sphinx:
   extra_extensions:
     - teachbooks_favourites
+    - sphinx_tags
+    - sphinx_sitemap
+  local_extensions:
+    bioschemas_jsonld: _ext
   config:
     language: en
     html_favicon: "figures/TB_favicon.ico"
-    html_baseurl: "https://tgx-um.github.io/intro-bioinformatics-biomedical-sciences"
+    html_baseurl: "https://tgx-um.github.io/intro-bioinformatics-biomedical-sciences/"
     html_static_path: ["figures"]
     html_theme_options:
       logo:
@@ -38,6 +42,53 @@ sphinx:
     # questions-only edition.
     hide_solutions: false
     exercise_style: "solution_follow_exercise"
+    # Tags: one page per tag, listing every page that carries it. Tag names are databases,
+    # tools and topics (see "Annotating a page" in the README). Topics are grey, the rest blue.
+    tags_create_tags: true
+    tags_extension: ["md"]
+    tags_output_dir: "_tags"
+    tags_create_badges: true
+    tags_intro_text: "Tags:"
+    tags_page_title: "Tag"
+    tags_page_header: "Pages with this tag"
+    tags_overview_title: "All tags"
+    tags_index_head: "Tags"
+    tags_badge_colors:
+      "sequence alignment": "secondary"
+      "homology": "secondary"
+      "genes": "secondary"
+      "genetic variants": "secondary"
+      "human disease": "secondary"
+      "proteins": "secondary"
+      "pathways": "secondary"
+      "small molecules": "secondary"
+      "identifiers": "secondary"
+    # sphinx-tags writes toctrees into its generated pages, which sphinx-external-toc
+    # warns about; the pages are in _toc.yml through a glob.
+    suppress_warnings: ["etoc.toctree"]
+    # Sitemap for TeSS and search engines (needs the trailing slash on html_baseurl).
+    sitemap_url_scheme: "{link}"
+    # Bioschemas JSON-LD for pages with a `bioschemas:` block in their front matter
+    # (book/_ext/bioschemas_jsonld.py).
+    bioschemas_people:
+      martens: {"name": "Marvin Martens", "identifier": "https://orcid.org/0000-0003-2230-0840"}
+      willighagen: {"name": "Egon Willighagen", "identifier": "https://orcid.org/0000-0001-7542-0286"}
+      eijssen: {"name": "Lars Eijssen", "identifier": "https://orcid.org/0000-0002-6473-2839"}
+      coort: {"name": "Susan Coort", "identifier": "https://orcid.org/0000-0003-1224-9690"}
+      evelo: {"name": "Chris Evelo", "identifier": "https://orcid.org/0000-0002-5301-3142"}
+      ehrhart: {"name": "Friederike Ehrhart", "identifier": "https://orcid.org/0000-0002-7770-620X"}
+    bioschemas_default_authors: [martens, willighagen, eijssen, coort]
+    bioschemas_defaults:
+      license: "https://creativecommons.org/licenses/by/4.0/"
+      educationalLevel: "Beginner"
+      audience:
+        "@type": "EducationalAudience"
+        educationalRole: "student"
+        name: "Bachelor students in Biomedical Sciences, and self-learners new to bioinformatics"
+      provider:
+        "@type": "Organization"
+        name: "Department of Translational Genomics, Maastricht University"
+        url: "https://www.maastrichtuniversity.nl/research/translational-genomics"
     linkcheck_ignore:
       - "https://www.omim.org/.*"
       - "https://doi.org/.*"

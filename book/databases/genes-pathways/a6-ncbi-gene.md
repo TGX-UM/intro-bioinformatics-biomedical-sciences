@@ -1,6 +1,9 @@
 (db-p1-a6)=
 # Assignment 6: Genetic and functional information on your gene from NCBI
 
+```{tags} NCBI Gene, genes
+```
+
 *Time: 30 min.*
 
 :::{note}

@@ -1,5 +1,26 @@
+---
+bioschemas:
+  description: "Module on getting answers out of the main biological databases by following real genes (IGF-1, APC, and TP53, LMNA or APOE) through OMIM, WikiPathways, Ensembl, NCBI Gene, ChEBI, PubChem, UniProt, dbSNP and ClinVar. Three browser-based practicals and a reference guide with one page per database."
+  keywords: [biological databases, OMIM, WikiPathways, Ensembl, NCBI Gene, ChEBI, PubChem, UniProt, dbSNP, ClinVar, genetic variants, identifiers]
+  about: [topic_0091, topic_0199, topic_0078, topic_0602, topic_0622, topic_2258]
+  teaches:
+    - Find which diseases a gene is linked to, and which variants cause them, in OMIM
+    - Read a pathway diagram in WikiPathways and place a gene, protein or metabolite in its biological context
+    - Look up a small molecule and its biological roles in ChEBI and PubChem
+    - Describe a gene's location, transcripts, RefSeq records, expression and phenotypes in Ensembl and NCBI Gene
+    - Describe a variant, its alleles, consequences, frequencies and clinical classification, in dbSNP, ClinVar and Ensembl
+    - Describe a protein's function, location, modifications, interactions and structure in UniProt
+    - Follow one gene through all these databases and explain why they do not always agree
+  timeRequired: PT7H
+  learningResourceType: [tutorial, exercise]
+  isPartOf: intro
+  hasPart: [databases/guide/index, databases/genes-pathways/index, databases/variants-proteins/index, databases/one-gene/index]
+---
 (databases)=
 # Biological databases
+
+```{tags} genes, genetic variants, proteins, pathways, small molecules
+```
 
 *Course: BBS2002, bachelor Biomedical Sciences, year 2. Total time: about 7 hours, in three
 practicals.*

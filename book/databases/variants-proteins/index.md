@@ -1,7 +1,31 @@
+---
+bioschemas:
+  description: "Practical on variants and proteins: place the tumour-suppressor gene APC in Ensembl, study its variants in dbSNP and ClinVar, explore the APC protein in UniProt, and compare how dbSNP and Ensembl describe the same variant."
+  keywords: [APC, genetic variants, Ensembl, dbSNP, ClinVar, UniProt, colorectal cancer]
+  about: [topic_0199, topic_0078]
+  teaches:
+    - Describe a variant, its alleles, consequences, frequencies and clinical classification, in dbSNP, ClinVar and Ensembl
+    - Describe a protein's function, location, modifications, interactions and structure in UniProt
+  timeRequired: PT2H30M
+  learningResourceType: [exercise]
+  isPartOf: databases/index
+  hasPart: [databases/variants-proteins/a1-apc-variant, databases/variants-proteins/a2-apc-protein, databases/variants-proteins/a3-one-variant, databases/variants-proteins/extra-vhl]
+---
 (db-p2)=
 # Practical 2: Variants and proteins
 
 *Total time: about 2½ hours.*
+
+:::{admonition} Materials
+:class: tip
+- **Introductory lecture:** below (recording to follow).
+- **Videos and readings:** three UniProt videos and a paper, listed under *Before you start*.
+- **Reference guide:** [Ensembl](../guide/ensembl.md),
+  [dbSNP and ClinVar](../guide/dbsnp-clinvar.md), [UniProt](../guide/uniprot.md).
+
+```{tags} Ensembl, dbSNP, ClinVar, UniProt, genetic variants, proteins
+```
+:::
 
 APC is a tumour-suppressor gene: inherited variants that disable it cause familial adenomatous
 polyposis, and it is mutated in most colorectal cancers. In this practical you place the APC gene

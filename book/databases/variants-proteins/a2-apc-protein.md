@@ -1,6 +1,9 @@
 (db-p2-a2)=
 # Assignment 2: The APC protein in UniProt
 
+```{tags} UniProt, proteins
+```
+
 :::{note}
 Answers checked against the live databases between 22 and 28 October 2026. Each answer says
 when, and against which release, it was checked. Databases are updated all the time, so your

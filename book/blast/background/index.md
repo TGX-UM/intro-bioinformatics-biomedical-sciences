@@ -1,5 +1,19 @@
+---
+bioschemas:
+  description: "Seven short chapters on the theory behind sequence comparison for first-year Biomedical Sciences students: from DNA to protein, comparing sequences, alignment scoring for nucleotides and proteins, which BLAST program to use, interpreting BLAST output, and the FASTA format."
+  keywords: [sequence alignment, BLAST, substitution matrix, BLOSUM, PAM, E-value, FASTA, homology]
+  about: [topic_0080, topic_0160]
+  timeRequired: PT30M
+  learningResourceType: [reading material]
+  authors: [coort, evelo, eijssen, willighagen, ehrhart]
+  isPartOf: blast/index
+  hasPart: [blast/background/introduction, blast/background/comparing-sequences, blast/background/scoring-nucleotides, blast/background/scoring-proteins, blast/background/which-blast, blast/background/blast-output, blast/background/fasta-format]
+---
 (blast-background)=
 # Background: sequence alignment and BLAST
+
+```{tags} BLAST, sequence alignment
+```
 
 *Reading time: about 30 minutes.*
 

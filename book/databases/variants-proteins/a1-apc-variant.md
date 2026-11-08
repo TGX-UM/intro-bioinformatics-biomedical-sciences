@@ -1,6 +1,9 @@
 (db-p2-a1)=
 # Assignment 1: The APC gene and its variants
 
+```{tags} Ensembl, dbSNP, ClinVar, genetic variants, human disease
+```
+
 :::{note}
 Answers checked against the live databases between 22 and 28 October 2026. Each answer says
 when, and against which release, it was checked. Databases are updated all the time, so your

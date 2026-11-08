@@ -1,6 +1,9 @@
 (db-p1-a2)=
 # Assignment 2: The biological context of IGF1 from WikiPathways
 
+```{tags} WikiPathways, pathways
+```
+
 *Time: 30 min.*
 
 :::{note}

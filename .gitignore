@@ -117,6 +117,7 @@ pyproject.toml
 
 # Book build output and local environments
 book/_build/
+book/_tags/
 .venv/
 
 # Never published: assessment material

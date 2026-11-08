@@ -1,6 +1,9 @@
 (db-guide-identifiers)=
 # Identifier cheat-sheet
 
+```{tags} identifiers
+```
+
 The table lists the identifiers you meet in the practicals. Examples are for IGF1 unless stated otherwise.
 
 | Identifier | Database | Refers to | Example | What to know |

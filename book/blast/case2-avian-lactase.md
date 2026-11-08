@@ -1,5 +1,18 @@
+---
+bioschemas:
+  description: "BLASTx exercise: identify an unknown chicken transcript by comparing it with turkey and swan goose proteins, and find the gene in a poorly annotated genome."
+  keywords: [BLASTx, lactase, chicken, orthologue, genome annotation, NCBI Protein]
+  about: [topic_0080, topic_0622]
+  timeRequired: PT20M
+  learningResourceType: [exercise]
+  competencyRequired: ["Part 1 of the Sequence alignment and BLAST module"]
+  isPartOf: blast/index
+---
 (blast-case2)=
 # Case 2: An unknown chicken transcript (BLASTx)
+
+```{tags} BLAST, NCBI Protein, FASTA, sequence alignment, homology, genes
+```
 
 *Time: 20 min.*
 

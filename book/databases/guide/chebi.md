@@ -1,6 +1,9 @@
 (db-guide-chebi)=
 # ChEBI
 
+```{tags} ChEBI, small molecules
+```
+
 **What it is.** ChEBI, *Chemical Entities of Biological Interest*, <https://www.ebi.ac.uk/chebi/>, is a curated dictionary of small molecules at EMBL-EBI. It describes what a chemical entity *is* (structure, formula, charge, names) and how it relates to other entities and to biological **roles**, using an ontology. The website was rebuilt as **ChEBI 2.0** in October 2025; identifiers stayed the same. Its content is CC BY 4.0.
 
 **What question it answers.** What exactly is this compound, and how does it relate to similar ones? What biological roles does it have (hormone, metabolite, vasodilator, drug)? Which identifier should I use for it?

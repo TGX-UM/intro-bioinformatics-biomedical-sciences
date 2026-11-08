@@ -1,5 +1,18 @@
+---
+bioschemas:
+  description: "BLASTp exercise: align the human hemoglobin alpha and beta subunits, two paralogous proteins, and interpret the alignment and its scores."
+  keywords: [BLASTp, hemoglobin, paralogue, protein alignment, NCBI Protein, RefSeq]
+  about: [topic_0080, topic_0078]
+  timeRequired: PT30M
+  learningResourceType: [exercise]
+  competencyRequired: ["Part 1 of the Sequence alignment and BLAST module"]
+  isPartOf: blast/index
+---
 (blast-case1)=
 # Case 1: Hemoglobin α and β subunits (BLASTp)
+
+```{tags} BLAST, NCBI Protein, sequence alignment, homology, proteins
+```
 
 *Time: 30 min.*
 

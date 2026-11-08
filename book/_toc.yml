@@ -69,3 +69,6 @@ parts:
     - file: colophon.md
     - file: changelog.md
     - file: references.md
+    - file: _tags/tagsindex
+      sections:
+      - glob: _tags/*

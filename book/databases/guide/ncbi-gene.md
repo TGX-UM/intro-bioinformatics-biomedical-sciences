@@ -1,6 +1,9 @@
 (db-guide-ncbi-gene)=
 # NCBI Gene
 
+```{tags} NCBI Gene, genes
+```
+
 **What it is.** NCBI Gene, <https://www.ncbi.nlm.nih.gov/gene/>, is the gene database of the US National Center for Biotechnology Information (NCBI), part of the National Library of Medicine. NCBI also hosts PubMed, dbSNP, ClinVar, RefSeq and PubChem, and NCBI Gene connects them. It is a classic aggregating resource: one page per gene, for many species, pulling together nomenclature, genomic location, reference sequences, expression, phenotypes, pathways, variation, literature and links.
 
 **What question it answers.** A broad first overview of a gene: what it is called, where it is, which reference sequences exist for it, where it is expressed, which phenotypes and pathways it is linked to, and where to go next.

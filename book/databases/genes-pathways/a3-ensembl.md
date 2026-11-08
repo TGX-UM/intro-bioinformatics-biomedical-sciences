@@ -1,6 +1,9 @@
 (db-p1-a3)=
 # Assignment 3: Genetic and functional information on IGF1 from Ensembl
 
+```{tags} Ensembl, genes, homology
+```
+
 *Time: 30 min.*
 
 :::{note}

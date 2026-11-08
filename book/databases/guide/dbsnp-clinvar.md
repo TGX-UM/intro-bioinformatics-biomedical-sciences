@@ -1,6 +1,9 @@
 (db-guide-dbsnp-clinvar)=
 # dbSNP and ClinVar
 
+```{tags} dbSNP, ClinVar, genetic variants, human disease
+```
+
 Two NCBI databases work together for variants. **dbSNP**, <https://www.ncbi.nlm.nih.gov/snp/>, catalogues short genetic variants (single-nucleotide variants, small insertions and deletions) and gives each position a reference SNP identifier, the **rs number**. **ClinVar**, <https://www.ncbi.nlm.nih.gov/clinvar/>, collects **clinical interpretations** of variants, submitted by diagnostic laboratories, research groups and expert panels. A dbSNP page shows the ClinVar interpretations for its alleles, but ClinVar is the primary source.
 
 **What question they answer.** Where exactly is this variant, which alleles exist there, and what does each do to the transcripts and protein? How common is each allele in different populations? Is an allele considered pathogenic, benign or uncertain, by whom and on what evidence?

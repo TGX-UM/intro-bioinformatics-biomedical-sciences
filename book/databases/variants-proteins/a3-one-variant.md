@@ -1,6 +1,9 @@
 (db-p2-a3)=
 # Assignment 3: One variant, two databases
 
+```{tags} dbSNP, Ensembl, genetic variants
+```
+
 *Time: 30 min.*
 
 :::{note}
