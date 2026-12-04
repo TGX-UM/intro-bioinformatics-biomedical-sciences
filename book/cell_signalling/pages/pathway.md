@@ -1,5 +1,6 @@
-## Preparation!
-* Check the software installation instructions 
+# Practical: Pathway analysis for cell signaling
+
+## Preparation!ware installation instructions 
 * Download the BBS2042-Practical3.zip file from the student portal (on the UM remote connection, save the zip file in C: > Users > Public > Public Downloads). Unzip the zip file (Right-click > 7-zip > Extract Here). This folder contains all data and files required for the practical. 
 
 
