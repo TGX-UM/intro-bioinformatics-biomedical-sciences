@@ -70,16 +70,6 @@ Practicals 1 and 2 each end with an **additional practice** assignment on a new 
 (CERT1 and VHL). Some assignments come in three versions (A, B and C), each built around a
 different gene: choose one, and do another later if you want more practice.
 
-(db-practice-quiz)=
-## Practice quiz
-
-:::{note}
-A practice quiz will be added here.
-:::
-
-<!-- Practice quiz: replace the note above with the quiz (for example an embedded H5P quiz, or a
-page of multiple-choice exercises), and link it from the practical pages. -->
-
 ## About the answers
 
 Answers sit under their questions, in a collapsed **Solution** block. Try the question first,
