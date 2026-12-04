@@ -64,6 +64,13 @@ parts:
         sections:
         - file: databases/one-gene/assignment.md
 
+  - caption: "Module 3: Cell signalling"
+    numbered: false
+    chapters:
+    - file: cell_signalling/README.md
+      sections:
+      - file: cell_signalling/pages/pathway.md
+
   - caption: About this book
     chapters:
     - file: colophon.md
